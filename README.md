@@ -31,7 +31,7 @@ My goal is simple: write clean code, build reliable software, and grow into an e
 ## 🤝 Connect
 
 <a href="https://github.com/clay-0101"><img src="https://skillicons.dev/icons?i=github" /></a>
-<a href="https://www.linkedin.com/in/carry-saini-583095354"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+<a href="https://www.linkedin.com/in/carry-saini-527a6543b/"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
 <a href="mailto:sainicarry@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 
 ## 💻 Tech Stack
