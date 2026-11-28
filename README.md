@@ -1,22 +1,47 @@
-# Hi, I’m Carry! 👋
+<p align="center">
+  <img src="assets/banner.png" alt="Banner" width="100%" />
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=carry&color=blue&style=flat)
+<h1 align="center">Hi 👋, I'm Carry</h1>
 
+<h3 align="center">Full-Stack Developer · Gen AI</h3>
 
-# 💫 About Me:
-🎓 CS Undergrad '28 <br>🌱 Mastering MERN Stack & Database Design.<br>💡 Solving complex logic through clean, scalable code.<br>🎯 Focus: Building scalable, high-performance web architectures.
+<p align="center">
+  <a href="https://github.com/clay-0101">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Building+projects.;%3E+Breaking+things.;%3E+Learning+always." alt="Typing SVG" />
+  </a>
+</p>
 
+<p align="center">Building scalable web products with clean architecture and now bringing Generative AI into them.</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/cairryy/?hl=en) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carry-saini-583095354/) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sainicarry@gmail.com)
+## 🚀 About Me
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=clay-0101&theme=apprentice&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=clay-0101&theme=apprentice&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=clay-0101&theme=apprentice&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="assets/about.png" align="right" width="260" alt="Developer Illustration" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Carry**, here — a Computer Science undergrad (Class of 2028) focused on full-stack development.
+
+I enjoy building complete, production-ready products with the **MERN stack**, from the database design to the user interface. I've finished my backend work in MERN and I'm now moving into **Generative AI**.
+
+Currently, I'm learning **LLM APIs, prompt design and AI-powered backends**, while sharpening my problem-solving through **Data Structures & Algorithms**.
+
+My goal is simple: write clean code, build reliable software, and grow into an engineer who creates products that last.
+
+<br clear="right" />
+
+## 🤝 Connect
+
+<a href="https://github.com/clay-0101"><img src="https://skillicons.dev/icons?i=github" /></a>
+<a href="https://www.linkedin.com/in/carry-saini-583095354"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+<a href="mailto:sainicarry@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+
+## 💻 Tech Stack
+
+[![](https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,tailwind,html,css,c,py,git,github,vscode,figma)](https://skillicons.dev)
+
+## 📊 GitHub Stats
+
+[![](https://streak-stats.demolab.com?user=clay-0101&theme=city_lights&hide_border=false&border_radius=5)](https://git.io/streak-stats)
+
+## 📈 Activity Graph
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=clay-0101&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16)](https://github.com/ashutosh00710/github-readme-activity-graph)
