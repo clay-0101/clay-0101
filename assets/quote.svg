@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="150" viewBox="0 0 800 150" role="img" aria-label="Philosophy quote">
+  <rect width="800" height="150" rx="14" fill="#1e1e2e"/>
+  <rect x="0.5" y="0.5" width="799" height="149" rx="13.5" fill="none" stroke="#2c2c40"/>
+  <text x="34" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#2dd4bf" opacity="0.7">&#8220;</text>
+  <text x="62" y="68" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#2dd4bf">Building projects. Breaking things. Learning always.</text>
+  <text x="766" y="120" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#2f9fd8">- Carry</text>
+</svg>
