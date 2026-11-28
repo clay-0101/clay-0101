@@ -45,3 +45,11 @@ My goal is simple: write clean code, build reliable software, and grow into an e
 ## 📈 Activity Graph
 
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=clay-0101&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+## ⌘ Commit Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clay-0101/clay-0101/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/clay-0101/clay-0101/output/github-snake.svg" />
+  <img alt="Commit activity snake" src="https://raw.githubusercontent.com/clay-0101/clay-0101/output/github-snake-dark.svg" />
+</picture>
